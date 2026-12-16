@@ -10,9 +10,8 @@ def c_to_f(celsius):
 
     Example: c_to_f(100) -> 212.0
     """
-    F=0
-    F = (celsius *9/5) + 32
-    return F
+    return (celsius *9/5) + 32
+    
 
 
 def f_to_c(fahrenheit):
@@ -20,9 +19,7 @@ def f_to_c(fahrenheit):
 
     Example: f_to_c(32) -> 0.0
     """
-
-    C = (fahrenheit - 32) * 5/9
-    return C
+    return (fahrenheit - 32) * 5/9
 
 
 def receipt_total(subtotal, tax_rate, tip_rate):
