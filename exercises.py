@@ -72,11 +72,10 @@ def count_vowels(text):
 
 
 
-print(count_vowels("Hello"))  # Output: 2
 print(c_to_f(10))  # Output: 50.0
 print(f_to_c(50))  # Output: 10.0
 print(receipt_total(100, 0.08, 0.15))  # Output: 123.0
 print(initials("Cayo Patrick"))  # Output: "C.P."
 print(reverse_word("python"))  # Output: "nohtyp"
-
+print(count_vowels("Hello"))  # Output: 2
 
