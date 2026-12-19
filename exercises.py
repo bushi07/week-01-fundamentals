@@ -36,6 +36,7 @@ def receipt_total(subtotal, tax_rate, tip_rate):
     return round(total, 2)
 
 
+
 def initials(full_name):
     """Return the initials of a full name, each followed by a dot.
 
@@ -56,6 +57,7 @@ def reverse_word(word):
     Example: reverse_word("python") -> "nohtyp"
     """
     return word[::-1]
+
 
 
 def count_vowels(text):
