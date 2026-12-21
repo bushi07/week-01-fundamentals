@@ -46,7 +46,7 @@ def initials(full_name):
     """
     words = full_name.split()
     if not words:
-        return " "
+        return ""
     return ".".join(word[0].upper() for word in words) + "."
 
 
